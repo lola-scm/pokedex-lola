@@ -1,0 +1,71 @@
+[
+  {
+    "id": 11,
+    "name": "Leo",
+    "type": "Poison",
+    "image": "./leo.png"
+  },
+  {
+    "id": 12,
+    "name": "Hugo",
+    "type": "Dragon",
+    "image": "./hugo.png"
+  },
+  {
+    "id": 13,
+    "name": "Mareva",
+    "type": "Eau",
+    "image": "./mareva.png"
+  },
+  {
+    "id": 14,
+    "name": "Clem",
+    "type": "Psy",
+    "image": "./clem.png"
+  },
+  {
+    "id": 15,
+    "name": "Amélie",
+    "type": "Electrique",
+    "image": "./amelie.png"
+  },
+  {
+    "id": 16,
+    "name": "Jean",
+    "type": "Eau",
+    "image": "./jean.png"
+  },
+  {
+    "id": 17,
+    "name": "Jo",
+    "type": "Poison",
+    "image": "./jo.png"
+  },
+  {
+    "id": 18,
+    "name": "Mael",
+    "type": "Insecte",
+    "image": "./mael.png"
+  },
+  {
+    "id": 19,
+    "name": "Melv",
+    "type": "Normal",
+    "image": "./melv.png"
+  },
+  {
+    "id": 20,
+    "name": "Mimi",
+    "type": "Fee",
+    "image": "./mimi.png"
+  },
+  {
+    "id": 21,
+    "name": "Yayou",
+    "type": "Feu",
+    "image": "./yayou.png"
+  }
+
+  
+
+]

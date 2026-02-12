@@ -1,0 +1,83 @@
+.body {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.titre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.card {
+  background-color: pink;
+  display: flex;
+  border-radius: 5%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  width: 200px;
+  height: 250px;
+  margin: 10px;
+}
+
+.img {
+  width: 100px;
+  height: 120px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-image: url(https://img.freepik.com/vecteurs-libre/conception-modele-etoiles-argent_23-2150012542.jpg?semt=ais_hybrid&w=740&q=80);
+}
+
+.name {
+  margin-top: auto;
+  margin-bottom: 0px;
+}
+
+.Eau {
+  color: blue;
+}
+
+.Feu {
+  color: orange;
+}
+
+.Insecte {
+  color: green;
+}
+
+.Electrique {
+  color: grey;
+}
+
+.Normal {
+  color: brown;
+}
+
+.Poison {
+  color: purple;
+}
+
+.Fee {
+  color: plum;
+}
+
+.Plante {
+  color: greenyellow
+}
+
+.Dragon {
+  color: silver
+}
+
+.button {
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 25%;
+  
+}
